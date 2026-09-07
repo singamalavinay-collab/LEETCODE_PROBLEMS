@@ -25,4 +25,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3668-restore-finishing-order](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3668-restore-finishing-order) |
+## String
+|  |
+| ------- |
+| [0940-distinct-subsequences-ii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0940-distinct-subsequences-ii) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0940-distinct-subsequences-ii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0940-distinct-subsequences-ii) |
 <!---LeetCode Topics End-->
