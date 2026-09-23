@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1551-minimum-operations-to-make-array-equal](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1551-minimum-operations-to-make-array-equal) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
+| [3857-minimum-cost-to-split-into-ones](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3857-minimum-cost-to-split-into-ones) |
 | [3870-count-commas-in-range](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3875-construct-uniform-parity-array-i) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0940-distinct-subsequences-ii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0940-distinct-subsequences-ii) |
+| [3857-minimum-cost-to-split-into-ones](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3857-minimum-cost-to-split-into-ones) |
 ## Sorting
 |  |
 | ------- |
