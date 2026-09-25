@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0349-intersection-of-two-arrays) |
+| [1833-maximum-ice-cream-bars](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1833-maximum-ice-cream-bars) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3668-restore-finishing-order](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3668-restore-finishing-order) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0349-intersection-of-two-arrays) |
+| [1833-maximum-ice-cream-bars](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1833-maximum-ice-cream-bars) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2154-keep-multiplying-found-values-by-two) |
 ## Simulation
 |  |
@@ -73,4 +75,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
+## Greedy
+|  |
+| ------- |
+| [1833-maximum-ice-cream-bars](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1833-maximum-ice-cream-bars) |
+## Counting Sort
+|  |
+| ------- |
+| [1833-maximum-ice-cream-bars](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1833-maximum-ice-cream-bars) |
 <!---LeetCode Topics End-->
