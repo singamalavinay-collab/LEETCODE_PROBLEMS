@@ -37,12 +37,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0349-intersection-of-two-arrays) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [3668-restore-finishing-order](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3668-restore-finishing-order) |
+| [3760-maximum-substrings-with-distinct-start](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3760-maximum-substrings-with-distinct-start) |
 ## String
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0058-length-of-last-word) |
 | [0940-distinct-subsequences-ii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0940-distinct-subsequences-ii) |
 | [3498-reverse-degree-of-a-string](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3498-reverse-degree-of-a-string) |
+| [3760-maximum-substrings-with-distinct-start](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3760-maximum-substrings-with-distinct-start) |
 ## Dynamic Programming
 |  |
 | ------- |
