@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0349-intersection-of-two-arrays) |
 | [1550-three-consecutive-odds](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1550-three-consecutive-odds) |
 | [1833-maximum-ice-cream-bars](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1833-maximum-ice-cream-bars) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2974-minimum-number-game](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2974-minimum-number-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0058-length-of-last-word) |
 | [0940-distinct-subsequences-ii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0940-distinct-subsequences-ii) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3498-reverse-degree-of-a-string) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3760-maximum-substrings-with-distinct-start) |
 ## Dynamic Programming
@@ -71,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0349-intersection-of-two-arrays) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2396-strictly-palindromic-number](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2396-strictly-palindromic-number) |
 ## Binary Search
 |  |
