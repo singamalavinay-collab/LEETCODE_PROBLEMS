@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0070-climbing-stairs) |
 | [1551-minimum-operations-to-make-array-equal](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1551-minimum-operations-to-make-array-equal) |
 | [2396-strictly-palindromic-number](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2396-strictly-palindromic-number) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0070-climbing-stairs) |
 | [0940-distinct-subsequences-ii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0940-distinct-subsequences-ii) |
 | [3857-minimum-cost-to-split-into-ones](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3857-minimum-cost-to-split-into-ones) |
 ## Sorting
@@ -119,4 +121,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2974-minimum-number-game](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2974-minimum-number-game) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
