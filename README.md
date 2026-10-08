@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1848-minimum-distance-to-the-target-element](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1848-minimum-distance-to-the-target-element) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2108-find-first-palindromic-string-in-the-array) |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2660-determine-the-winner-of-a-bowling-game](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2660-determine-the-winner-of-a-bowling-game) |
 | [2974-minimum-number-game](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2974-minimum-number-game) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0940-distinct-subsequences-ii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0940-distinct-subsequences-ii) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2108-find-first-palindromic-string-in-the-array) |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [3498-reverse-degree-of-a-string](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3498-reverse-degree-of-a-string) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3760-maximum-substrings-with-distinct-start) |
 ## Dynamic Programming
