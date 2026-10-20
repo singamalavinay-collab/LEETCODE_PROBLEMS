@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0070-climbing-stairs) |
 | [1551-minimum-operations-to-make-array-equal](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1551-minimum-operations-to-make-array-equal) |
+| [1925-count-square-sum-triples](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1925-count-square-sum-triples) |
 | [2396-strictly-palindromic-number](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2396-strictly-palindromic-number) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [1925-count-square-sum-triples](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1925-count-square-sum-triples) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Matrix
 |  |
