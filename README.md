@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0070-climbing-stairs) |
+| [1486-xor-operation-in-an-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1486-xor-operation-in-an-array) |
 | [1551-minimum-operations-to-make-array-equal](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1551-minimum-operations-to-make-array-equal) |
 | [1925-count-square-sum-triples](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1925-count-square-sum-triples) |
 | [2396-strictly-palindromic-number](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2396-strictly-palindromic-number) |
@@ -190,4 +191,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0137-single-number-ii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0137-single-number-ii) |
 | [0260-single-number-iii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0260-single-number-iii) |
+| [1486-xor-operation-in-an-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1486-xor-operation-in-an-array) |
 <!---LeetCode Topics End-->
