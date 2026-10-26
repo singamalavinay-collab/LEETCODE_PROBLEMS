@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3618-split-array-by-prime-indices](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3618-split-array-by-prime-indices) |
 | [3668-restore-finishing-order](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3668-restore-finishing-order) |
+| [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3701-compute-alternating-sum](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3701-compute-alternating-sum) |
 | [3875-construct-uniform-parity-array-i](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2974-minimum-number-game](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2974-minimum-number-game) |
 | [3360-stone-removal-game](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3498-reverse-degree-of-a-string) |
+| [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3701-compute-alternating-sum](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3701-compute-alternating-sum) |
 ## Two Pointers
 |  |
@@ -192,4 +194,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0137-single-number-ii) |
 | [0260-single-number-iii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0260-single-number-iii) |
 | [1486-xor-operation-in-an-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1486-xor-operation-in-an-array) |
+| [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 <!---LeetCode Topics End-->
