@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0055-jump-game) |
 | [0137-single-number-ii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0137-single-number-ii) |
 | [0229-majority-element-ii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0238-product-of-array-except-self) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0070-climbing-stairs) |
 | [0940-distinct-subsequences-ii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0940-distinct-subsequences-ii) |
 | [3857-minimum-cost-to-split-into-ones](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3857-minimum-cost-to-split-into-ones) |
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0055-jump-game) |
 | [1833-maximum-ice-cream-bars](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1833-maximum-ice-cream-bars) |
 ## Counting Sort
 |  |
