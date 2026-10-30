@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3184-count-pairs-that-form-a-complete-day-i) |
 | [3285-find-indices-of-stable-mountains](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3285-find-indices-of-stable-mountains) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
+| [3452-sum-of-good-numbers](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3452-sum-of-good-numbers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3618-split-array-by-prime-indices](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3618-split-array-by-prime-indices) |
 | [3668-restore-finishing-order](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3668-restore-finishing-order) |
