@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0238-product-of-array-except-self) |
 | [0260-single-number-iii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0260-single-number-iii) |
 | [0349-intersection-of-two-arrays](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0349-intersection-of-two-arrays) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1408-string-matching-in-an-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1408-string-matching-in-an-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0070-climbing-stairs) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1323-maximum-69-number](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1323-maximum-69-number) |
 | [1486-xor-operation-in-an-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1486-xor-operation-in-an-array) |
 | [1551-minimum-operations-to-make-array-equal](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1551-minimum-operations-to-make-array-equal) |
