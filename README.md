@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3880-minimum-absolute-difference-between-two-values](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3880-minimum-absolute-difference-between-two-values) |
 | [3903-smallest-stable-index-i](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3904-smallest-stable-index-ii) |
 ## Math
@@ -210,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1925-count-square-sum-triples](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1925-count-square-sum-triples) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2778-sum-of-squares-of-special-elements) |
+| [3880-minimum-absolute-difference-between-two-values](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3880-minimum-absolute-difference-between-two-values) |
 ## Matrix
 |  |
 | ------- |
