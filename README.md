@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0260-single-number-iii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0260-single-number-iii) |
 | [0349-intersection-of-two-arrays](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0349-intersection-of-two-arrays) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [1207-unique-number-of-occurrences](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1207-unique-number-of-occurrences) |
 | [1267-count-servers-that-communicate](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1267-count-servers-that-communicate) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0073-set-matrix-zeroes) |
 | [0229-majority-element-ii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0349-intersection-of-two-arrays) |
+| [1207-unique-number-of-occurrences](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1207-unique-number-of-occurrences) |
 | [1748-sum-of-unique-elements](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1748-sum-of-unique-elements) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
