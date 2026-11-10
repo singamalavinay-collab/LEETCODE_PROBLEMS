@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1408-string-matching-in-an-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1408-string-matching-in-an-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1550-three-consecutive-odds](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1550-three-consecutive-odds) |
+| [1619-mean-of-array-after-removing-some-elements](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1619-mean-of-array-after-removing-some-elements) |
 | [1748-sum-of-unique-elements](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1748-sum-of-unique-elements) |
 | [1833-maximum-ice-cream-bars](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1833-maximum-ice-cream-bars) |
 | [1848-minimum-distance-to-the-target-element](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1848-minimum-distance-to-the-target-element) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0349-intersection-of-two-arrays) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
+| [1619-mean-of-array-after-removing-some-elements](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1619-mean-of-array-after-removing-some-elements) |
 | [1833-maximum-ice-cream-bars](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1833-maximum-ice-cream-bars) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
