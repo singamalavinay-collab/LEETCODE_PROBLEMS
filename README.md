@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3668-restore-finishing-order](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3668-restore-finishing-order) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3701-compute-alternating-sum](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3701-compute-alternating-sum) |
+| [3727-maximum-alternating-sum-of-squares](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2974-minimum-number-game](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2974-minimum-number-game) |
+| [3727-maximum-alternating-sum-of-squares](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Simulation
 |  |
 | ------- |
@@ -186,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0055-jump-game) |
 | [1323-maximum-69-number](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1323-maximum-69-number) |
 | [1833-maximum-ice-cream-bars](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1833-maximum-ice-cream-bars) |
+| [3727-maximum-alternating-sum-of-squares](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Counting Sort
 |  |
 | ------- |
