@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2185-counting-words-with-a-given-prefix](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2678-number-of-senior-citizens](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2678-number-of-senior-citizens) |
+| [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3136-valid-word](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3136-valid-word) |
 | [3498-reverse-degree-of-a-string](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3498-reverse-degree-of-a-string) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3760-maximum-substrings-with-distinct-start) |
