@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2255-count-prefixes-of-a-given-string) |
+| [2645-minimum-additions-to-make-valid-string](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2645-minimum-additions-to-make-valid-string) |
 | [2678-number-of-senior-citizens](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2678-number-of-senior-citizens) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3136-valid-word](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3136-valid-word) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0070-climbing-stairs) |
 | [0940-distinct-subsequences-ii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0940-distinct-subsequences-ii) |
+| [2645-minimum-additions-to-make-valid-string](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2645-minimum-additions-to-make-valid-string) |
 | [3857-minimum-cost-to-split-into-ones](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3857-minimum-cost-to-split-into-ones) |
 ## Sorting
 |  |
@@ -194,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1323-maximum-69-number](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1323-maximum-69-number) |
 | [1833-maximum-ice-cream-bars](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1833-maximum-ice-cream-bars) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2645-minimum-additions-to-make-valid-string](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2645-minimum-additions-to-make-valid-string) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Counting Sort
 |  |
@@ -215,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2645-minimum-additions-to-make-valid-string](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2645-minimum-additions-to-make-valid-string) |
 ## Bracket Sequences
 |  |
 | ------- |
