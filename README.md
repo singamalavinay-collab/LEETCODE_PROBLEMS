@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3285-find-indices-of-stable-mountains](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3285-find-indices-of-stable-mountains) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3364-minimum-positive-sum-subarray](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3364-minimum-positive-sum-subarray) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3452-sum-of-good-numbers](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3452-sum-of-good-numbers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3618-split-array-by-prime-indices](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3618-split-array-by-prime-indices) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3360-stone-removal-game](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3360-stone-removal-game) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3618-split-array-by-prime-indices](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3618-split-array-by-prime-indices) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -189,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3618-split-array-by-prime-indices](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3618-split-array-by-prime-indices) |
 ## Greedy
 |  |
@@ -239,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1925-count-square-sum-triples](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1925-count-square-sum-triples) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2778-sum-of-squares-of-special-elements) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3880-minimum-absolute-difference-between-two-values](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3880-minimum-absolute-difference-between-two-values) |
 ## Matrix
 |  |
@@ -280,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3364-minimum-positive-sum-subarray](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3364-minimum-positive-sum-subarray) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Z Algorithm
 |  |
 | ------- |
