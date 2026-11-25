@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3701-compute-alternating-sum](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3701-compute-alternating-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3833-count-dominant-indices](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3833-count-dominant-indices) |
 | [3875-construct-uniform-parity-array-i](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3880-minimum-absolute-difference-between-two-values](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3880-minimum-absolute-difference-between-two-values) |
@@ -243,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1925-count-square-sum-triples](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1925-count-square-sum-triples) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3833-count-dominant-indices](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3833-count-dominant-indices) |
 | [3880-minimum-absolute-difference-between-two-values](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3880-minimum-absolute-difference-between-two-values) |
 ## Matrix
 |  |
