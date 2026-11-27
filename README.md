@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0260-single-number-iii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0260-single-number-iii) |
 | [0349-intersection-of-two-arrays](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0349-intersection-of-two-arrays) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0867-transpose-matrix](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0867-transpose-matrix) |
 | [1207-unique-number-of-occurrences](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1207-unique-number-of-occurrences) |
 | [1267-count-servers-that-communicate](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1267-count-servers-that-communicate) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0067-add-binary) |
+| [0867-transpose-matrix](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0867-transpose-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2660-determine-the-winner-of-a-bowling-game](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2660-determine-the-winner-of-a-bowling-game) |
@@ -252,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0073-set-matrix-zeroes) |
+| [0867-transpose-matrix](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0867-transpose-matrix) |
 | [1267-count-servers-that-communicate](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1267-count-servers-that-communicate) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 ## Boyer–Moore Majority Vote Algorithm
