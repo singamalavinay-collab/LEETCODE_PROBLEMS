@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3875-construct-uniform-parity-array-i](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3880-minimum-absolute-difference-between-two-values](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3880-minimum-absolute-difference-between-two-values) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3903-smallest-stable-index-i](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3904-smallest-stable-index-ii) |
 ## Math
@@ -258,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0867-transpose-matrix](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0867-transpose-matrix) |
 | [1267-count-servers-that-communicate](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1267-count-servers-that-communicate) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -305,4 +307,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Graph Theory
+|  |
+| ------- |
+| [3898-find-the-degree-of-each-vertex](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3898-find-the-degree-of-each-vertex) |
 <!---LeetCode Topics End-->
