@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0067-add-binary) |
+| [0392-is-subsequence](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0392-is-subsequence) |
 | [0940-distinct-subsequences-ii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0940-distinct-subsequences-ii) |
 | [1408-string-matching-in-an-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1408-string-matching-in-an-array) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0070-climbing-stairs) |
+| [0392-is-subsequence](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0392-is-subsequence) |
 | [0940-distinct-subsequences-ii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0940-distinct-subsequences-ii) |
 | [2645-minimum-additions-to-make-valid-string](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2645-minimum-additions-to-make-valid-string) |
 | [3857-minimum-cost-to-split-into-ones](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3857-minimum-cost-to-split-into-ones) |
@@ -180,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0011-container-with-most-water) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0349-intersection-of-two-arrays) |
+| [0392-is-subsequence](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0392-is-subsequence) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2149-rearrange-array-elements-by-sign) |
