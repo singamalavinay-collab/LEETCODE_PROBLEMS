@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0055-jump-game) |
 | [0073-set-matrix-zeroes](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0073-set-matrix-zeroes) |
 | [0137-single-number-ii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0137-single-number-ii) |
+| [0209-minimum-size-subarray-sum](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0209-minimum-size-subarray-sum) |
 | [0229-majority-element-ii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0238-product-of-array-except-self) |
 | [0260-single-number-iii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0260-single-number-iii) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0238-product-of-array-except-self) |
 | [3364-minimum-positive-sum-subarray](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3364-minimum-positive-sum-subarray) |
 | [3903-smallest-stable-index-i](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3903-smallest-stable-index-i) |
@@ -197,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0209-minimum-size-subarray-sum) |
 | [0349-intersection-of-two-arrays](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0349-intersection-of-two-arrays) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -308,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0209-minimum-size-subarray-sum](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0209-minimum-size-subarray-sum) |
 | [3364-minimum-positive-sum-subarray](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Z Algorithm
