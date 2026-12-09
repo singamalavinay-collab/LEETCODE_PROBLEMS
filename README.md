@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0349-intersection-of-two-arrays) |
 | [0424-longest-repeating-character-replacement](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0424-longest-repeating-character-replacement) |
+| [0567-permutation-in-string](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0567-permutation-in-string) |
 | [1207-unique-number-of-occurrences](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1207-unique-number-of-occurrences) |
 | [1748-sum-of-unique-elements](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1748-sum-of-unique-elements) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0067-add-binary) |
 | [0392-is-subsequence](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0392-is-subsequence) |
 | [0424-longest-repeating-character-replacement](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0424-longest-repeating-character-replacement) |
+| [0567-permutation-in-string](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0567-permutation-in-string) |
 | [0940-distinct-subsequences-ii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0940-distinct-subsequences-ii) |
 | [1408-string-matching-in-an-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1408-string-matching-in-an-array) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -193,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0392-is-subsequence) |
+| [0567-permutation-in-string](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0567-permutation-in-string) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -315,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0209-minimum-size-subarray-sum) |
 | [0424-longest-repeating-character-replacement](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0424-longest-repeating-character-replacement) |
+| [0567-permutation-in-string](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0567-permutation-in-string) |
 | [3364-minimum-positive-sum-subarray](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Z Algorithm
