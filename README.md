@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0015-3sum) |
 | [0045-jump-game-ii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0055-jump-game) |
 | [0073-set-matrix-zeroes](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0073-set-matrix-zeroes) |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0015-3sum) |
 | [0229-majority-element-ii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0349-intersection-of-two-arrays) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -192,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0015-3sum) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0392-is-subsequence) |
