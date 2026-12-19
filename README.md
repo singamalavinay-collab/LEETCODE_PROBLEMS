@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1748-sum-of-unique-elements](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1748-sum-of-unique-elements) |
 | [1833-maximum-ice-cream-bars](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1833-maximum-ice-cream-bars) |
 | [1848-minimum-distance-to-the-target-element](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1848-minimum-distance-to-the-target-element) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1844-replace-all-digits-with-characters) |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1935-maximum-number-of-words-you-can-type) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -212,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0392-is-subsequence) |
 | [0567-permutation-in-string](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0567-permutation-in-string) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2396-strictly-palindromic-number](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2396-strictly-palindromic-number) |
