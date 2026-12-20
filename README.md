@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1848-minimum-distance-to-the-target-element](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1848-minimum-distance-to-the-target-element) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2104-sum-of-subarray-ranges) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
@@ -270,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2104-sum-of-subarray-ranges) |
 | [2645-minimum-additions-to-make-valid-string](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2645-minimum-additions-to-make-valid-string) |
 ## Bracket Sequences
 |  |
@@ -356,4 +358,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3898-find-the-degree-of-each-vertex](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3898-find-the-degree-of-each-vertex) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
