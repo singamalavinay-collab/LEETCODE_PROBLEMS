@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2974-minimum-number-game](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2974-minimum-number-game) |
 | [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2980-check-if-bitwise-or-has-trailing-zeros) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
+| [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3184-count-pairs-that-form-a-complete-day-i) |
 | [3285-find-indices-of-stable-mountains](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3285-find-indices-of-stable-mountains) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2404-most-frequent-even-element](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2404-most-frequent-even-element) |
+| [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3184-count-pairs-that-form-a-complete-day-i) |
 | [3668-restore-finishing-order](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3668-restore-finishing-order) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3760-maximum-substrings-with-distinct-start) |
@@ -313,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0260-single-number-iii](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/0260-single-number-iii) |
 | [1486-xor-operation-in-an-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1486-xor-operation-in-an-array) |
 | [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2980-check-if-bitwise-or-has-trailing-zeros) |
+| [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3674-minimum-operations-to-equalize-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3674-minimum-operations-to-equalize-array) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 ## String Matching
