@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2404-most-frequent-even-element](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2404-most-frequent-even-element) |
+| [3146-permutation-difference-between-two-strings](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3146-permutation-difference-between-two-strings) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3184-count-pairs-that-form-a-complete-day-i) |
 | [3668-restore-finishing-order](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3668-restore-finishing-order) |
@@ -159,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2710-remove-trailing-zeros-from-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3136-valid-word](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3136-valid-word) |
+| [3146-permutation-difference-between-two-strings](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3146-permutation-difference-between-two-strings) |
 | [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 | [3498-reverse-degree-of-a-string](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3498-reverse-degree-of-a-string) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3760-maximum-substrings-with-distinct-start) |
