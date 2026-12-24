@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2660-determine-the-winner-of-a-bowling-game](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2660-determine-the-winner-of-a-bowling-game) |
 | [2678-number-of-senior-citizens](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2678-number-of-senior-citizens) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2778-sum-of-squares-of-special-elements) |
+| [2951-find-the-peaks](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2951-find-the-peaks) |
 | [2974-minimum-number-game](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2974-minimum-number-game) |
 | [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2980-check-if-bitwise-or-has-trailing-zeros) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -295,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1925-count-square-sum-triples](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/1925-count-square-sum-triples) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2778-sum-of-squares-of-special-elements) |
+| [2951-find-the-peaks](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/2951-find-the-peaks) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3833-count-dominant-indices](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3833-count-dominant-indices) |
 | [3880-minimum-absolute-difference-between-two-values](https://github.com/singamalavinay-collab/LEETCODE_PROBLEMS/tree/master/3880-minimum-absolute-difference-between-two-values) |
